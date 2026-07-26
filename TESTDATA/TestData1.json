@@ -1,0 +1,24 @@
+// Source - https://stackoverflow.com/q
+// Posted by billz, modified by community. See post 'Timeline' for change history
+// Retrieved 2025-11-30, License - CC BY-SA 3.0
+
+[  
+    {  
+        "name":"John",
+        "city":"Berlin",
+        "cars":[  
+            "audi",
+            "bmw"
+        ],
+        "job":"Teacher"
+    },
+    {  
+        "name":"Mark",
+        "city":"Oslo",
+        "cars":[  
+            "VW",
+            "Toyata"
+        ],
+        "job":"Doctor"
+    }
+]
